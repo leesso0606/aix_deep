@@ -7,6 +7,7 @@ import numpy as np
 from sklearn.model_selection import cross_validate
 from sklearn.linear_model import SGDClassifier
 
+# 인공신경망
 
 # keras.datasets.fashion_mnist.load_data : 딥러닝학습을 위한 옷정보 6만장 데이터
 # 1. 데이터 불러오기
